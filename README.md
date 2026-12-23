@@ -1,2 +1,2 @@
-# Kripa-birthday-surprise
-♥️🥰😋😜🤩
+my rule
+
